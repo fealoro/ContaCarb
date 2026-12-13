@@ -1,0 +1,122 @@
+[
+  {
+    "Giorno": "Lunedì",
+    "Data": "2026-12-14",
+    "Pasto": "Pranzo",
+    "Alimento": "Insalata",
+    "Weight": false,
+    "Note": ""
+  },
+  {
+    "Giorno": "Lunedì",
+    "Data": "2026-12-14",
+    "Pasto": "Pranzo",
+    "Alimento": "Risotto giallo",
+    "Weight": true,
+    "Note": ""
+  },
+  {
+    "Giorno": "Lunedì",
+    "Data": "2026-12-14",
+    "Pasto": "Pranzo",
+    "Alimento": "Carote a rondelle",
+    "Weight": false,
+    "Note": ""
+  },
+  {
+    "Giorno": "Lunedì",
+    "Data": "2026-12-14",
+    "Pasto": "Pranzo",
+    "Alimento": "Crema chantilly",
+    "Weight": true,
+    "Note": ""
+  },
+  {
+    "Giorno": "Martedì",
+    "Data": "2026-12-15",
+    "Pasto": "Pranzo",
+    "Alimento": "Insalata mista con fagioli",
+    "Weight": false,
+    "Note": ""
+  },
+  {
+    "Giorno": "Martedì",
+    "Data": "2026-12-15",
+    "Pasto": "Pranzo",
+    "Alimento": "Tortellini con panna",
+    "Weight": true,
+    "Note": ""
+  },
+  {
+    "Giorno": "Martedì",
+    "Data": "2026-12-15",
+    "Pasto": "Pranzo",
+    "Alimento": "Banana",
+    "Weight": true,
+    "Note": ""
+  },
+  {
+    "Giorno": "Giovedì",
+    "Data": "2026-12-17",
+    "Pasto": "Pranzo",
+    "Alimento": "Insalata con legumi",
+    "Weight": true,
+    "Note": ""
+  },
+  {
+    "Giorno": "Giovedì",
+    "Data": "2026-12-17",
+    "Pasto": "Pranzo",
+    "Alimento": "Luganighetta CH",
+    "Weight": false,
+    "Note": ""
+  },
+  {
+    "Giorno": "Giovedì",
+    "Data": "2026-12-17",
+    "Pasto": "Pranzo",
+    "Alimento": "Polenta",
+    "Weight": true,
+    "Note": ""
+  },
+  {
+    "Giorno": "Giovedì",
+    "Data": "2026-12-17",
+    "Pasto": "Pranzo",
+    "Alimento": "Mela",
+    "Weight": true,
+    "Note": ""
+  },
+  {
+    "Giorno": "Venerdì",
+    "Data": "2026-12-18",
+    "Pasto": "Pranzo",
+    "Alimento": "Insalata con cavoli",
+    "Weight": false,
+    "Note": ""
+  },
+  {
+    "Giorno": "Venerdì",
+    "Data": "2026-12-18",
+    "Pasto": "Pranzo",
+    "Alimento": "Pasta al tonno",
+    "Weight": true,
+    "Note": ""
+  },
+  {
+    "Giorno": "Venerdì",
+    "Data": "2026-12-18",
+    "Pasto": "Pranzo",
+    "Alimento": "Spinaci",
+    "Weight": false,
+    "Note": ""
+  },
+  {
+    "Giorno": "Venerdì",
+    "Data": "2026-12-18",
+    "Pasto": "Pranzo",
+    "Alimento": "Yogurt",
+    "Weight": true,
+    "Note": ""
+  }
+]
