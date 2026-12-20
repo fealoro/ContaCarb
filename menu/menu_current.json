@@ -1,0 +1,58 @@
+[
+  {
+    "Giorno": "Lunedì",
+    "Data": "2026-12-21",
+    "Pasto": "Pranzo",
+    "Alimento": "Insalata mista",
+    "Weight": false,
+    "Note": ""
+  },
+  {
+    "Giorno": "Lunedì",
+    "Data": "2026-12-21",
+    "Pasto": "Pranzo",
+    "Alimento": "Fagiolini",
+    "Weight": false,
+    "Note": ""
+  },
+  {
+    "Giorno": "Lunedì",
+    "Data": "2026-12-21",
+    "Pasto": "Pranzo",
+    "Alimento": "Risotto ai formaggi",
+    "Weight": true,
+    "Note": ""
+  },
+  {
+    "Giorno": "Lunedì",
+    "Data": "2026-12-21",
+    "Pasto": "Pranzo",
+    "Alimento": "Frutta mista",
+    "Weight": true,
+    "Note": ""
+  },
+  {
+    "Giorno": "Martedì",
+    "Data": "2026-12-22",
+    "Pasto": "Pranzo",
+    "Alimento": "Insalata mista",
+    "Weight": false,
+    "Note": ""
+  },
+  {
+    "Giorno": "Martedì",
+    "Data": "2026-12-22",
+    "Pasto": "Pranzo",
+    "Alimento": "Pasta salmone e zucchine",
+    "Weight": true,
+    "Note": ""
+  },
+  {
+    "Giorno": "Martedì",
+    "Data": "2026-12-22",
+    "Pasto": "Pranzo",
+    "Alimento": "Pandoro",
+    "Weight": true,
+    "Note": ""
+  }
+]
